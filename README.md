@@ -132,6 +132,9 @@ A list of sites I found particularly cool or helpful. Format heavily inspired by
 
 
 
+1. [WARSHIP WORKSHOP](https://antgames.ai/play/warship-workshop/#play) - Free 3D spaceship builder & space auto battler in the browser (289 parts, 30 hulls, 1,000-rank ladder, no sign-up)
+1. [BRIDGE STRESS TEST](https://antgames.ai/play/bridge-stress-test/) - Free browser train bridge physics simulation with live compression/tension stress colours and slow-motion failure replays
+
 ## Packages/Applications
 1. [Raylib](https://www.raylib.com/) - Easy library for video game design.
 1. [Witr](https://github.com/pranshuparmar/witr) - CLI tools that tell you why a process is running
